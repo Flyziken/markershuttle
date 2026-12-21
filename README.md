@@ -6,13 +6,15 @@ Public support and feedback tracker for **MarkerShuttle**, a Premiere Pro UXP pa
 
 ## Current release
 
-- MarkerShuttle **1.0.0**
+- MarkerShuttle **1.2.0**
 - Adobe Premiere Pro **25.6 or newer**
 - Windows and macOS
 
 ## Get MarkerShuttle
 
-MarkerShuttle 1.0.0 is coming to **aescripts + aeplugins** (pay what you want, suggested US$9.99). The store link will be added here when the listing is live.
+MarkerShuttle is sold directly at a price you choose: US$9.99 suggested, US$4.99 minimum. You get the `.ccx` installer by email after purchase. Payments are handled by Dodo Payments.
+
+[See price and terms](https://store.flyz.dev/pricing/)
 
 - [Install guide](INSTALL.md) — install, verify, update, uninstall
 - [Privacy](PRIVACY.md) — runs locally, no network, no account
