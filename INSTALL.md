@@ -17,7 +17,7 @@ After you [buy MarkerShuttle](https://store.flyz.dev/pricing/), Dodo Payments em
    Because the package comes from outside the Adobe Marketplace, Creative Cloud shows an extra warning. Confirm to continue.
 3. Start Premiere and open **Window > UXP Plugins > MarkerShuttle**.
 
-On Windows, installing does not need Adobe UXP Developer Mode (tested with an earlier MarkerShuttle version on Premiere 26.5.2). On macOS, the double-click install and installing without Developer Mode are not yet verified. If the install does not finish on your Mac, please [open an issue](https://github.com/Flyziken/markershuttle/issues/new?template=bug_report.yml).
+On Windows, installing does not need Adobe UXP Developer Mode.
 
 ## Verify the download (optional)
 
