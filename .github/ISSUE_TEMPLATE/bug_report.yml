@@ -23,8 +23,8 @@ body:
     id: marker_shuttle_version
     attributes:
       label: MarkerShuttle version
-      description: For example, 1.0.0
-      placeholder: 1.0.0
+      description: For example, 1.3.1
+      placeholder: 1.3.1
     validations:
       required: true
 
@@ -71,7 +71,7 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      description: Numbered steps are ideal. Include the relevant Recording starts at value and duplicate policy if applicable.
+      description: Numbered steps are ideal. Include the relevant Start value and duplicate policy if applicable.
       placeholder: |
         1. Open...
         2. Select...
