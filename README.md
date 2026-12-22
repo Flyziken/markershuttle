@@ -6,7 +6,7 @@ Public support and feedback tracker for **MarkerShuttle**, a panel for Adobe® P
 
 ## Current release
 
-- MarkerShuttle **1.3.1**
+- MarkerShuttle **1.3.2**
 - Premiere **25.6 or newer**
 - Windows and macOS
 

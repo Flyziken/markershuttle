@@ -8,12 +8,12 @@
 
 ## Get the installer
 
-After you [buy MarkerShuttle](https://store.flyz.dev/pricing/), Dodo Payments emails you a download link for `MarkerShuttle-v1.3.1.ccx`. If the link has expired, download the file again from the Dodo Payments customer portal.
+After you [buy MarkerShuttle](https://store.flyz.dev/pricing/), Dodo Payments emails you a download link for `MarkerShuttle-v1.3.2.ccx`. If the link has expired, download the file again from the Dodo Payments customer portal.
 
 ## Install
 
 1. Quit Premiere.
-2. Double-click `MarkerShuttle-v1.3.1.ccx`. Creative Cloud Desktop opens and asks you to confirm the install.
+2. Double-click `MarkerShuttle-v1.3.2.ccx`. Creative Cloud Desktop opens and asks you to confirm the install.
    Because the package comes from outside the Adobe Marketplace, Creative Cloud shows an extra warning. Confirm to continue.
 3. Start Premiere and open **Window > UXP Plugins > MarkerShuttle**.
 
@@ -21,13 +21,13 @@ On Windows, installing does not need Adobe UXP Developer Mode.
 
 ## Verify the download (optional)
 
-- macOS: `shasum -a 256 MarkerShuttle-v1.3.1.ccx`
-- Windows (PowerShell): `Get-FileHash .\MarkerShuttle-v1.3.1.ccx -Algorithm SHA256`
+- macOS: `shasum -a 256 MarkerShuttle-v1.3.2.ccx`
+- Windows (PowerShell): `Get-FileHash .\MarkerShuttle-v1.3.2.ccx -Algorithm SHA256`
 
-Expected SHA-256 for 1.3.1:
+Expected SHA-256 for 1.3.2:
 
 ```
-4ff358d43bcfc0e7ed23cc8b45cd1e2d5815b0b5fdbac996f96f626119908c9d
+a25f3a197cfad64e780744923685f61f8fedf3fda7313a454b9e9b78af99abd9
 ```
 
 ## Update

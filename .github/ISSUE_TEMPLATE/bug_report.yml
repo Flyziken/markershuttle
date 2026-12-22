@@ -23,8 +23,8 @@ body:
     id: marker_shuttle_version
     attributes:
       label: MarkerShuttle version
-      description: For example, 1.3.1
-      placeholder: 1.3.1
+      description: For example, 1.3.2
+      placeholder: 1.3.2
     validations:
       required: true
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2
+
+- A table without column names, pasted or opened from a CSV or TSV file, now keeps its first marker and has its names matched. The first row used to be taken for the column names.
+
 ## 1.3.1
 
 Changes since 1.2.0.
