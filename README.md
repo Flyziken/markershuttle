@@ -6,7 +6,7 @@ Public support and feedback tracker for **MarkerShuttle**, a panel for Adobe® P
 
 ## Current release
 
-- MarkerShuttle **1.3.1**
+- MarkerShuttle **1.3.2**
 - Premiere **25.6 or newer**
 - Windows and macOS
 
@@ -33,11 +33,11 @@ MarkerShuttle is built around recording-to-edit workflows. It can:
 - show and accept drop-frame timecode, and sequences that start at another timecode, such as 01:00:00:00
 - queue multiple sources for one active sequence
 - preview new, duplicate, replacement, and excluded markers before changing the sequence
-- preserve marker names, comments, durations, types, and colors when supported
+- keep marker names, comments and durations, and set marker types and colors
 - override marker metadata globally, per marker, or with batch edits
 - create manual marker sources before import
 - export sequence markers as YouTube chapters, with a check of the chapter rules, or as CSV that can be imported again
-- reposition or conservatively remove recent imports without guessing at edited markers
+- move or remove a recent import; markers you edited stay as they are
 - copy non-sensitive diagnostics for support
 
 MarkerShuttle runs locally. It does not require an account and does not include analytics or network access.
@@ -63,13 +63,13 @@ For the most useful report, include:
 - a screenshot or short screen recording when useful
 - **Copy diagnostics** output from MarkerShuttle when available
 
-Diagnostics are designed not to include source filenames, target sequence names, marker/rule text, raw error messages, or local filesystem paths, but you should still review anything you paste into a public issue.
+Diagnostics leave out source file names, sequence names, marker and rule text, raw error messages and local file paths.
 
 ## Source code
 
 MarkerShuttle is currently distributed as closed-source software. This public repository intentionally contains support material only; it is not a source mirror.
 
-Please do not open pull requests expecting application source files to be present here. Product feedback and reproducible bug reports are welcome through Issues.
+Product feedback and reproducible bug reports are welcome through Issues.
 
 ## Documentation index
 
