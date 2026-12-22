@@ -27,7 +27,7 @@ On Windows, installing does not need Adobe UXP Developer Mode.
 Expected SHA-256 for 1.3.2:
 
 ```
-a25f3a197cfad64e780744923685f61f8fedf3fda7313a454b9e9b78af99abd9
+72e89a9a5c9b82effecc8d0c9566cf56135b63876adb34e8620d5a594be422da
 ```
 
 ## Update

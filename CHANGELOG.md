@@ -3,6 +3,7 @@
 ## 1.3.2
 
 - A table without column names, pasted or opened from a CSV or TSV file, now keeps its first marker and has its names matched. The first row used to be taken for the column names.
+- After an import with Replace duplicates, Undo import and Remove in Recent imports also bring back the markers that were replaced, with their name, time, comment, type, duration and color.
 
 ## 1.3.1
 
