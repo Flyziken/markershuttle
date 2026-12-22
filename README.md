@@ -1,13 +1,13 @@
 # MarkerShuttle
 
-Public support and feedback tracker for **MarkerShuttle**, a Premiere Pro UXP panel for moving recording markers into an edit timeline.
+Public support and feedback tracker for **MarkerShuttle**, a panel for Adobe® Premiere® (formerly Premiere Pro) that moves recording markers into an edit timeline.
 
 > This repository is for support, bug reports, feature requests, and public release information. The application source code is maintained privately and is not published in this repository.
 
 ## Current release
 
 - MarkerShuttle **1.3.1**
-- Adobe Premiere Pro **25.6 or newer**
+- Premiere **25.6 or newer**
 - Windows and macOS
 
 ## Get MarkerShuttle
@@ -54,7 +54,7 @@ Before opening a bug report, please check whether the issue already exists and i
 For the most useful report, include:
 
 - MarkerShuttle version
-- Premiere Pro version
+- Premiere version
 - Windows or macOS version
 - source type used (`XML`, MarkerShuttle CSV, timestamp text, `SRT`, `CSV`, or `TSV`)
 - exact steps to reproduce
@@ -73,3 +73,5 @@ Please do not open pull requests expecting application source files to be presen
 ## Documentation index
 
 A concise [machine-readable documentation index](llms.txt) links to the actual features, usage and limitations of this project.
+
+Adobe and Adobe Premiere are either registered trademarks or trademarks of Adobe in the United States and/or other countries.
