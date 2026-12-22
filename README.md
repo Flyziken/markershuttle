@@ -6,7 +6,7 @@ Public support and feedback tracker for **MarkerShuttle**, a Premiere Pro UXP pa
 
 ## Current release
 
-- MarkerShuttle **1.2.0**
+- MarkerShuttle **1.3.1**
 - Adobe Premiere Pro **25.6 or newer**
 - Windows and macOS
 
@@ -24,15 +24,18 @@ MarkerShuttle is sold directly at a price you choose: US$9.99 suggested, US$4.99
 
 MarkerShuttle is built around recording-to-edit workflows, including OBS/XMEML markers. It can:
 
-- import sequence markers from XMEML/XML, MarkerShuttle CSV, timestamp text, SRT, CSV, and TSV sources
-- map ordinary delimited files before import
-- place each source relative to a configurable **Recording starts at** timeline position
+- import markers from XMEML/XML, MarkerShuttle CSV, timestamp text, SRT, CSV, and TSV sources
+- open Premiere's own marker lists (**File > Export > Markers**)
+- use the open sequence's markers as a source, to export them or import them into another sequence
+- map the columns of other CSV and TSV files before import
+- place each source with its own **Start** time on the sequence
+- show and accept drop-frame timecode, and sequences that start at another timecode, such as 01:00:00:00
 - queue multiple sources for one active sequence
 - preview new, duplicate, replacement, and excluded markers before changing the sequence
 - preserve marker names, comments, durations, types, and colors when supported
 - override marker metadata globally, per marker, or with batch edits
 - create manual marker sources before import
-- export Premiere sequence markers to a round-trip CSV format and creator-oriented local formats
+- export sequence markers as YouTube chapters, with a check of the chapter rules, or as CSV that can be imported again
 - reposition or conservatively remove recent imports without guessing at edited markers
 - copy non-sensitive diagnostics for support
 
@@ -42,9 +45,9 @@ MarkerShuttle runs locally. It does not require an account and does not include 
 
 Use GitHub Issues for public support:
 
-- **Found a bug?** [Report a bug](https://github.com/FlyzDev/markershuttle/issues/new?template=bug_report.yml)
-- **Have an idea?** [Request a feature](https://github.com/FlyzDev/markershuttle/issues/new?template=feature_request.yml)
-- **Browse existing reports:** [Issues](https://github.com/FlyzDev/markershuttle/issues)
+- **Found a bug?** [Report a bug](https://github.com/Flyziken/markershuttle/issues/new?template=bug_report.yml)
+- **Have an idea?** [Request a feature](https://github.com/Flyziken/markershuttle/issues/new?template=feature_request.yml)
+- **Browse existing reports:** [Issues](https://github.com/Flyziken/markershuttle/issues)
 
 Before opening a bug report, please check whether the issue already exists and include enough information to reproduce it.
 
@@ -57,7 +60,7 @@ For the most useful report, include:
 - exact steps to reproduce
 - what you expected and what actually happened
 - a screenshot or short screen recording when useful
-- **Copy Diagnostics** output from MarkerShuttle when available
+- **Copy diagnostics** output from MarkerShuttle when available
 
 Diagnostics are designed not to include source filenames, target sequence names, marker/rule text, raw error messages, or local filesystem paths, but you should still review anything you paste into a public issue.
 
