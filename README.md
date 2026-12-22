@@ -22,9 +22,10 @@ MarkerShuttle is sold directly at a price you choose: US$9.99 suggested, US$4.99
 
 ## What MarkerShuttle does
 
-MarkerShuttle is built around recording-to-edit workflows, including OBS/XMEML markers. It can:
+MarkerShuttle is built around recording-to-edit workflows. It can:
 
 - import markers from XMEML/XML, MarkerShuttle CSV, timestamp text, SRT, CSV, and TSV sources
+- open the Premiere XML files that the StreamUP Chapter Marker Manager plugin for OBS writes (recordings at whole frame rates, such as 30 or 60 fps)
 - open Premiere's own marker lists (**File > Export > Markers**)
 - use the open sequence's markers as a source, to export them or import them into another sequence
 - map the columns of other CSV and TSV files before import
