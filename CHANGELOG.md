@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.3
+
+- On Windows, text copied from apps that end lines with LF or CR alone now shows its lines in the Paste text box, and each line is read as its own marker.
+- With Replace duplicates selected, the status line at the bottom now counts new markers and markers to replace separately, for example "1 new · 2 to replace". It used to call all of them new.
+
 ## 1.3.2
 
 - A table without column names, pasted or opened from a CSV or TSV file, now keeps its first marker and has its names matched. The first row used to be taken for the column names.

@@ -2,7 +2,7 @@
 
 > Panel for Adobe® Premiere® (formerly Premiere Pro) that imports and exports recording markers, XMEML XML, CSV, TSV, SRT and timestamp text. Preview markers and apply a timeline offset.
 
-Public support repository only; closed-source application. README states version 1.3.2, Premiere 25.6+, Windows and macOS. Local operation. On sale at store.flyz.dev. No affiliation with Adobe.
+Public support repository only; closed-source application. README states version 1.3.3, Premiere 25.6+, Windows and macOS. Local operation. On sale at store.flyz.dev. No affiliation with Adobe.
 
 ## Documentation
 
