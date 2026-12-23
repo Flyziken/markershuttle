@@ -13,8 +13,8 @@ After you [buy MarkerShuttle](https://store.flyz.dev/pricing/), Dodo Payments em
 ## Install
 
 1. Quit Premiere.
-2. Double-click `MarkerShuttle-v1.3.2.ccx`. Creative Cloud Desktop opens and asks you to confirm the install.
-   Because the package comes from outside the Adobe Marketplace, Creative Cloud shows an extra warning. Confirm to continue.
+2. Double-click `MarkerShuttle-v1.3.2.ccx`. Creative Cloud Desktop opens and shows two windows. In the first, click **Install**, or **Continue** if an older version is installed.
+   Because the package comes from outside the Adobe Marketplace, Creative Cloud then shows an extra warning. Click **OK**.
 3. Start Premiere and open **Window > UXP Plugins > MarkerShuttle**.
 
 On Windows, installing does not need Adobe UXP Developer Mode.
